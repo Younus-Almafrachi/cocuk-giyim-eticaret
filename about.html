@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hakkımızda & Hikâyemiz | Minoa Kids</title>
+  <meta name="description" content="Minoa Kids olarak miniklerin hassas tenine saygılı, %100 organik ve zamansız çocuk kıyafetleri tasarlıyoruz. Felsefemiz ve değerlerimiz.">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+<body>
+
+  <!-- ÜST DUYURU ÇUBUĞU -->
+  <div class="announcement-bar">
+    <span>Tüm siparişlerde <strong>500 TL üzeri ücretsiz kargo!</strong> İlk siparişine özel %10 indirim kuponu: <strong>MINOA10</strong></span>
+    <a href="products.html" class="announcement-link">Koleksiyonu Keşfet →</a>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <button class="mobile-menu-btn" id="mobileMenuToggle" aria-label="Menüyü Aç">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+
+      <a href="index.html" class="brand-logo">
+        <span class="brand-name">MINOA KIDS</span>
+        <span class="brand-slogan">ORGANİK & ZAMANSIZ</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Ana Menü">
+        <a href="index.html" class="nav-link">Ana Sayfa</a>
+        <a href="products.html" class="nav-link">Tüm Ürünler</a>
+        <a href="products.html?category=bebek" class="nav-link">Bebek (0-24 Ay)</a>
+        <a href="products.html?category=kiz-cocuk" class="nav-link">Kız Çocuk</a>
+        <a href="products.html?category=erkek-cocuk" class="nav-link">Erkek Çocuk</a>
+        <a href="products.html?category=aksesuar" class="nav-link">Aksesuar</a>
+        <a href="about.html" class="nav-link active">Hakkımızda</a>
+      </nav>
+
+      <div class="header-actions">
+        <form class="header-search-form" action="products.html" method="GET">
+          <svg class="header-search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="search" name="search" class="header-search-input" placeholder="Ürün ara..." autocomplete="off">
+        </form>
+
+        <a href="products.html?wishlist=true" class="action-btn" title="Favorilerim" aria-label="Favorilerim">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          <span class="wishlist-count-badge" style="display: none;">0</span>
+        </a>
+
+        <div class="cart-btn-wrapper">
+          <button class="action-btn" onclick="openCartDrawer()" title="Sepetim" aria-label="Sepetim">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+            <span class="cart-count-badge" style="display: none;">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HAKKIMIZDA HERO -->
+  <section class="about-hero">
+    <div class="container" style="max-width: 800px;">
+      <span class="section-tag">Doğallık Tutkusu</span>
+      <h1 class="section-title" style="font-size: 2.8rem; margin-bottom: 16px;">Minik Bedenlere Saygılı, Doğaya Sadık Çocuk Modası</h1>
+      <p class="section-subtitle" style="font-size: 1.1rem; line-height: 1.8;">
+        Minoa Kids olarak, sentetik kumaşların ve hızlı tüketim çılgınlığının karşısında duruyoruz. Çocuklarımızın cildine değen her bir ipliğin temiz, nefes alan ve zararsız olmasını ilke edindik.
+      </p>
+    </div>
+  </section>
+
+  <!-- HİKÂYEMİZ VE ATÖLYE DETAYLARI -->
+  <section class="section">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-content">
+          <span class="section-tag">Nasıl Başladık?</span>
+          <h2>Anneliğin Saflığından İlham Alan Bir Yolculuk</h2>
+          <p>
+            Minoa Kids, bir annenin bebeğinin hassas ve alerjik cildine uygun, kimyasal boyalardan arındırılmış kıyafetler bulma arayışıyla filizlendi. Piyasadaki plastik karışımlı ve aşırı süslü ürünler yerine; sade, asil, pastel tonlarda ve saf keten-organik pamuklu giysiler hayal ettik.
+          </p>
+          <p>
+            Bugün İstanbul'daki butik atölyemizde; OEKO-TEX Standard 100 ve GOTS sertifikalı ipliklerle, geleneksel taş yıkama teknikleriyle kumaşlarımızı yumuşatıyor, hindistan cevizi kabuğundan düğmelerle el işçiliğini birleştiriyoruz.
+          </p>
+          <div style="margin-top: 24px;">
+            <a href="products.html" class="btn btn-primary">Koleksiyonu İncele →</a>
+          </div>
+        </div>
+
+        <div class="story-media">
+          <img 
+            src="images/products/muslin-salopet-tulum.jpg" 
+            alt="Minoa Kids Atölye ve Doğallık"
+            onerror="this.onerror=null; this.src='images/banner/organic-banner.svg'"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEĞERLERİMİZ -->
+  <section class="section section-bg-warm">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">İlkelerimiz</span>
+        <h2 class="section-title">Neden Minoa Kids?</h2>
+        <p class="section-subtitle">Ürünlerimizin her aşamasında ödün vermediğimiz temel prensipler.</p>
+      </div>
+
+      <div class="about-values-grid">
+        <div class="about-value-card">
+          <div class="icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3>%100 Sertifikalı Organik Pamuk</h3>
+          <p>Genetiği değiştirilmemiş tohumlardan, tarım ilacı ve sentetik gübre kullanılmadan yetiştirilen pamuklarla dokunan kumaşlar.</p>
+        </div>
+
+        <div class="about-value-card">
+          <div class="icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" y1="9" x2="9.01" y2="9"></line><line x1="15" y1="9" x2="15.01" y2="9"></line></svg>
+          </div>
+          <h3>Hassas Tene Uyumlu Konfor</h3>
+          <p>Yumuşak dikiş kenarları, dışarıya basılan yıkama etiketleri ve nikel içermeyen çıtçıtlar sayesinde ciltte sıfır tahriş.</p>
+        </div>
+
+        <div class="about-value-card">
+          <div class="icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+          </div>
+          <h3>Sürdürülebilir & Zamansız Tasarım</h3>
+          <p>Modası geçmeyen klasik İskandinav ve Fransız kesimleri. Kardeşten kardeşe aktarılabilecek kadar dayanıklı ve kaliteli kumaşlar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SSS (SIKÇA SORULAN SORULAR) -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Yardım & Destek</span>
+        <h2 class="section-title">Sıkça Sorulan Sorular</h2>
+        <p class="section-subtitle">Alışveriş ve ürünlerimiz hakkında aklınıza takılan tüm soruların cevapları.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Kumaşlarınız gerçekten %100 organik mi?</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            Evet, bebek ve çocuk giyim serilerimizin tamamında uluslararası GOTS (Global Organic Textile Standard) ve OEKO-TEX Standard 100 sertifikalı pamuk, keten ve müslin kumaşlar kullanılmaktadır. Ürünlerimizde kanserojen boyar madde veya ağır metaller kesinlikle bulunmaz.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>WhatsApp üzerinden nasıl sipariş verebilirim?</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            Sepetinizi oluşturduktan sonra Sepet Sayfamızdaki teslimat bilgilerinizi doldurup "WhatsApp ile Siparişi Gönder" butonuna tıkladığınızda, WhatsApp uygulamanız açılır. Sepetinizdeki ürünler, bedenler, adetler ve teslimat adresiniz hazır bir mesaj olarak WhatsApp hattımıza aktarılır. Temsilcimiz siparişinizi onaylayıp size kargo takip kodunuzu iletir.
+          </div>
+        </div>
+
+        <div class="faq-item" id="shipping">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Kargo ücreti ne kadar ve kaç günde teslim edilir?</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            500 TL ve üzeri tüm siparişlerde kargo tamamen ücretsizdir. 500 TL altındaki siparişlerde standart kargo ücreti 49 TL'dir. Siparişleriniz 1-2 iş günü içerisinde kargoya teslim edilmekte olup, teslimat süresi Türkiye genelinde 1-3 iş günüdür.
+          </div>
+        </div>
+
+        <div class="faq-item" id="returns">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>İade ve değişim şartlarınız nelerdir?</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            Siparişiniz elinize ulaştıktan sonra 14 gün içerisinde yıkanmamış, kullanılmamış ve orijinal etiketi sökülmemiş ürünler için beden değişimi veya iade talebinde bulunabilirsiniz. WhatsApp destek hattımız üzerinden anında değişim kodu alabilirsiniz.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Doğal keten ve müslin kıyafetleri nasıl yıkamalıyım?</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            Kıyafetlerimizi çamaşır makinesinde 30°C'de, benzer renklerle ve hassas yıkama programında yıkamanızı öneririz. Müslin ve keten dokular hava aldıkça yumuşar; kurutma makinesi yerine sererek kurutmak ve nemliyken tersten hafifçe ütülemek ömrünü uzatır.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BİZE ULAŞIN / İLETİŞİM FORMU -->
+  <section class="section section-bg-warm" id="contact">
+    <div class="container" style="max-width: 720px;">
+      <div class="section-header">
+        <span class="section-tag">İletişim</span>
+        <h2 class="section-title">Bize Mesaj Gönderin</h2>
+        <p class="section-subtitle">Sorularınız, beden önerileri veya özel talepleriniz için mesajınızı doğrudan bize iletebilirsiniz.</p>
+      </div>
+      <div class="cart-items-card">
+        <form id="contactForm" onsubmit="handleContactSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="contactName">Adınız Soyadınız</label>
+              <input type="text" id="contactName" class="form-control" placeholder="Örn: Ayşe Yılmaz" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contactEmail">E-posta Adresiniz</label>
+              <input type="email" id="contactEmail" class="form-control" placeholder="ornek@eposta.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="contactSubject">Konu</label>
+            <input type="text" id="contactSubject" class="form-control" placeholder="Örn: Beden seçimi hakkında" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="contactMessage">Mesajınız</label>
+            <textarea id="contactMessage" class="form-control" placeholder="Mesajınızı buraya yazabilirsiniz..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Mesajı Gönder</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-about">
+          <span class="brand-name" style="font-size: 1.5rem; margin-bottom: 10px; display: inline-block;">MINOA KIDS</span>
+          <p>Çocukların hassas tenine saygılı, zamansız ve sürdürülebilir doğal çocuk modası.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Koleksiyonlar</h4>
+          <ul class="footer-links">
+            <li><a href="products.html?category=bebek">Bebek (0-24 Ay)</a></li>
+            <li><a href="products.html?category=kiz-cocuk">Kız Çocuk (2-8 Yaş)</a></li>
+            <li><a href="products.html?category=erkek-cocuk">Erkek Çocuk (2-8 Yaş)</a></li>
+            <li><a href="products.html?category=aksesuar">Aksesuar & Ayakkabı</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Müşteri Hizmetleri</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">Hakkımızda</a></li>
+            <li><a href="cart.html">Sepetim & WhatsApp Sipariş</a></li>
+            <li><a href="about.html#faq">Sıkça Sorulan Sorular</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>WhatsApp Sipariş</h4>
+          <div class="footer-contact-list">
+            <div class="contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+              <span>+90 5XX XXX XX XX</span>
+            </div>
+            <div class="contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span>info@minoakids.com</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Minoa Kids Çocuk Giyim. Tüm hakları saklıdır.</p>
+        <div class="footer-payments">
+          <span class="payment-badge">WhatsApp Sipariş</span>
+          <span class="payment-badge">Havale / EFT</span>
+          <span class="payment-badge">SSL Güvenlik</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- OFFCANVAS SEPET ÇEKMECESİ -->
+  <div class="cart-overlay" id="cartOverlay" onclick="closeCartDrawer()"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Alışveriş Sepeti">
+    <div class="cart-drawer-header">
+      <h3>Sepetiniz (<span class="cart-count-badge" style="position: static; display: inline-block;">0</span>)</h3>
+      <button class="cart-drawer-close" onclick="closeCartDrawer()" aria-label="Kapat">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+    <div class="cart-drawer-body" id="cartDrawerBody"></div>
+    <div class="cart-drawer-footer" id="cartDrawerFooter"></div>
+  </aside>
+
+  <!-- MOBİL MENÜ DRAWER -->
+  <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+  <aside class="mobile-menu-drawer" id="mobileMenuDrawer">
+    <div class="mobile-menu-header">
+      <span class="brand-name" style="font-size: 1.3rem;">MINOA KIDS</span>
+      <button class="action-btn" id="mobileMenuClose" aria-label="Kapat">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link">Ana Sayfa</a>
+      <a href="products.html" class="mobile-nav-link">Tüm Ürünler</a>
+      <a href="products.html?category=bebek" class="mobile-nav-link">Bebek (0-24 Ay)</a>
+      <a href="products.html?category=kiz-cocuk" class="mobile-nav-link">Kız Çocuk</a>
+      <a href="products.html?category=erkek-cocuk" class="mobile-nav-link">Erkek Çocuk</a>
+      <a href="products.html?category=aksesuar" class="mobile-nav-link">Aksesuar</a>
+      <a href="about.html" class="mobile-nav-link active">Hakkımızda</a>
+      <a href="cart.html" class="mobile-nav-link">Sepetim</a>
+    </nav>
+  </aside>
+
+  <!-- SCRIPTS -->
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+
+  <script>
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      if (item) {
+        item.classList.toggle('open');
+      }
+    }
+
+    async function handleContactSubmit(e) {
+      e.preventDefault();
+      const fullName = document.getElementById('contactName').value.trim();
+      const email = document.getElementById('contactEmail').value.trim();
+      const subject = document.getElementById('contactSubject').value.trim();
+      const message = document.getElementById('contactMessage').value.trim();
+
+      try {
+        const res = await fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ fullName, email, subject, message })
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          showToast(data.error || 'Mesaj gönderilemedi.', 'error');
+          return;
+        }
+        showToast('Mesajınız alındı! En kısa sürede dönüş yapılacaktır.', 'success');
+        document.getElementById('contactForm').reset();
+      } catch (err) {
+        showToast('Sunucuya bağlanılamadı.', 'error');
+      }
+    }
+  </script>
+</body>
+</html>

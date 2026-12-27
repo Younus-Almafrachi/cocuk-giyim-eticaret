@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 700" width="1400" height="700">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F3EE"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle aesthetic background circle -->
+  <circle cx="50%" cy="45%" r="140" fill="#F7F3EE" stroke="#B87A44" stroke-width="1" stroke-opacity="0.25"/>
+  
+  <!-- Product / Category Icon Graphics -->
+  <g filter="url(#softShadow)">
+    <g opacity="0.15">
+             <circle cx="1100" cy="350" r="280" fill="#D9C7B2"/>
+             <circle cx="1150" cy="320" r="180" fill="#F0E5D8"/>
+           </g>
+           <g transform="translate(950, 180) scale(1.4)">
+             <path d="M80 80 C80 30, 160 30, 160 80 L180 200 C180 230, 140 240, 120 210 C100 240, 60 230, 60 200 Z" fill="#EDE4D8" stroke="#9C7E6A" stroke-width="3"/>
+             <circle cx="100" cy="110" r="4" fill="#9C7E6A"/><circle cx="100" cy="140" r="4" fill="#9C7E6A"/><circle cx="100" cy="170" r="4" fill="#9C7E6A"/>
+           </g>
+  </g>
+  
+  <!-- Tag Badge -->
+  
+  <rect x="30" y="30" width="140" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="100" y="48" font-family="'Plus Jakarta Sans', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#B87A44" text-anchor="middle" letter-spacing="1">
+    YENI SEZON 2026
+  </text>
+  
+  
+  <!-- Title / Product Label -->
+  <g transform="translate(0, 620)">
+    <text x="50%" y="20" font-family="'Outfit', 'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="600" fill="#2B2118" text-anchor="middle" letter-spacing="0.5">
+      Doğal Dokular, Zamansız Çocuk Modası
+    </text>
+    <text x="50%" y="45" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#7A685B" text-anchor="middle">
+      %100 GOTS Sertifikalı Organik Pamuk & Keten Koleksiyonu
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="600" height="700">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5EFE6"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle aesthetic background circle -->
+  <circle cx="50%" cy="45%" r="140" fill="#F5EFE6" stroke="#A67C52" stroke-width="1" stroke-opacity="0.25"/>
+  
+  <!-- Product / Category Icon Graphics -->
+  <g filter="url(#softShadow)">
+    <ellipse cx="300" cy="330" rx="90" ry="25" fill="#E8DCB8" stroke="#A67C52" stroke-width="3"/>
+           <path d="M245 325 C245 280, 355 280, 355 325 Z" fill="#DCCB9E" stroke="#A67C52" stroke-width="3"/>
+           <rect x="245" y="318" width="110" height="12" fill="#A67C52"/>
+           <ellipse cx="280" cy="415" rx="30" ry="15" fill="#E5D3BA" stroke="#A67C52" stroke-width="2"/>
+           <ellipse cx="320" cy="425" rx="30" ry="15" fill="#E5D3BA" stroke="#A67C52" stroke-width="2"/>
+  </g>
+  
+  <!-- Tag Badge -->
+  
+  <rect x="30" y="30" width="140" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="100" y="48" font-family="'Plus Jakarta Sans', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#A67C52" text-anchor="middle" letter-spacing="1">
+    TAMAMLAYICI PARÇALAR
+  </text>
+  
+  
+  <!-- Title / Product Label -->
+  <g transform="translate(0, 620)">
+    <text x="50%" y="20" font-family="'Outfit', 'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="600" fill="#2B2118" text-anchor="middle" letter-spacing="0.5">
+      AKSESUAR & AYAKKABI
+    </text>
+    <text x="50%" y="45" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#7A685B" text-anchor="middle">
+      Hasır şapkalar, ilk adım patikleri
+    </text>
+  </g>
+</svg>

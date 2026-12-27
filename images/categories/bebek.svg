@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="600" height="700">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5EFEB"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle aesthetic background circle -->
+  <circle cx="50%" cy="45%" r="140" fill="#F5EFEB" stroke="#B87A44" stroke-width="1" stroke-opacity="0.25"/>
+  
+  <!-- Product / Category Icon Graphics -->
+  <g filter="url(#softShadow)">
+    <path d="M260 320 C260 270, 340 270, 340 320 L360 440 C360 470, 320 480, 300 450 C280 480, 240 470, 240 440 Z" fill="#E8DDD2" stroke="#9E8271" stroke-width="3"/>
+           <circle cx="280" cy="350" r="4" fill="#9E8271"/><circle cx="280" cy="380" r="4" fill="#9E8271"/><circle cx="280" cy="410" r="4" fill="#9E8271"/>
+           <path d="M270 320 Q300 335 330 320" stroke="#9E8271" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- Tag Badge -->
+  
+  <rect x="30" y="30" width="140" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="100" y="48" font-family="'Plus Jakarta Sans', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#B87A44" text-anchor="middle" letter-spacing="1">
+    YENI KOLEKSIYON
+  </text>
+  
+  
+  <!-- Title / Product Label -->
+  <g transform="translate(0, 620)">
+    <text x="50%" y="20" font-family="'Outfit', 'Plus Jakarta Sans', sans-serif" font-size="17" font-weight="600" fill="#2B2118" text-anchor="middle" letter-spacing="0.5">
+      BEBEK (0-24 AY)
+    </text>
+    <text x="50%" y="45" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#7A685B" text-anchor="middle">
+      Müslin ve organik pamuklu dokular
+    </text>
+  </g>
+</svg>

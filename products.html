@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tüm Ürünler | Minoa Kids Çocuk Giyim</title>
+  <meta name="description" content="Organik pamuklu ve keten çocuk kıyafetleri kataloğu. Bebek, kız çocuk, erkek çocuk ve aksesuarları keşfedin.">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+<body>
+
+  <!-- ÜST DUYURU ÇUBUĞU -->
+  <div class="announcement-bar">
+    <span>Tüm siparişlerde <strong>500 TL üzeri ücretsiz kargo!</strong> İlk siparişine özel %10 indirim kuponu: <strong>MINOA10</strong></span>
+    <a href="cart.html" class="announcement-link">Sepete Git →</a>
+  </div>
+
+  <!-- HEADER & LOGO & MENÜ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <button class="mobile-menu-btn" id="mobileMenuToggle" aria-label="Menüyü Aç">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+
+      <a href="index.html" class="brand-logo">
+        <span class="brand-name">MINOA KIDS</span>
+        <span class="brand-slogan">ORGANİK & ZAMANSIZ</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Ana Menü">
+        <a href="index.html" class="nav-link">Ana Sayfa</a>
+        <a href="products.html" class="nav-link active">Tüm Ürünler</a>
+        <a href="products.html?category=bebek" class="nav-link">Bebek (0-24 Ay)</a>
+        <a href="products.html?category=kiz-cocuk" class="nav-link">Kız Çocuk</a>
+        <a href="products.html?category=erkek-cocuk" class="nav-link">Erkek Çocuk</a>
+        <a href="products.html?category=aksesuar" class="nav-link">Aksesuar</a>
+        <a href="about.html" class="nav-link">Hakkımızda</a>
+      </nav>
+
+      <div class="header-actions">
+        <form class="header-search-form" id="catalogSearchForm">
+          <svg class="header-search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="search" id="catalogSearchInput" class="header-search-input" placeholder="Ürün veya kumaş ara..." autocomplete="off">
+        </form>
+
+        <a href="products.html?wishlist=true" class="action-btn" title="Favorilerim" aria-label="Favorilerim">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          <span class="wishlist-count-badge" style="display: none;">0</span>
+        </a>
+
+        <div class="cart-btn-wrapper">
+          <button class="action-btn" onclick="openCartDrawer()" title="Sepetim" aria-label="Sepetim">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+            <span class="cart-count-badge" style="display: none;">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- KATALOG BAŞLIK ALANI -->
+  <div class="catalog-page-header">
+    <div class="container">
+      <h1 class="section-title" id="catalogTitle">Tüm Çocuk Giyim Koleksiyonu</h1>
+      <p class="section-subtitle" id="catalogSubtitle">Doğal keten, yumuşak organik pamuk ve nefes alan kumaşlarla hazırlanan parçalar.</p>
+    </div>
+  </div>
+
+  <!-- ANA KATALOG ALANI -->
+  <main class="container">
+    <div class="catalog-layout">
+      <!-- SOL FİLTRELEME KENAR ÇUBUĞU -->
+      <aside class="filter-sidebar" id="filterSidebar">
+        <div class="filter-sidebar-header">
+          <h3>Filtreler</h3>
+          <button class="clear-filters-btn" onclick="resetAllFilters()">Temizle</button>
+        </div>
+
+        <!-- Kategori Filtresi -->
+        <div class="filter-group">
+          <h4 class="filter-group-title">Kategoriler</h4>
+          <div class="filter-categories-list" id="categoryFilterList">
+            <button class="filter-cat-btn active" data-cat="all">
+              <span>Tümü</span>
+              <span class="cat-count">(15)</span>
+            </button>
+            <button class="filter-cat-btn" data-cat="bebek">
+              <span>Bebek (0-24 Ay)</span>
+              <span class="cat-count">(3)</span>
+            </button>
+            <button class="filter-cat-btn" data-cat="kiz-cocuk">
+              <span>Kız Çocuk (2-8 Yaş)</span>
+              <span class="cat-count">(4)</span>
+            </button>
+            <button class="filter-cat-btn" data-cat="erkek-cocuk">
+              <span>Erkek Çocuk (2-8 Yaş)</span>
+              <span class="cat-count">(4)</span>
+            </button>
+            <button class="filter-cat-btn" data-cat="aksesuar">
+              <span>Aksesuar & Ayakkabı</span>
+              <span class="cat-count">(4)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Beden Filtresi -->
+        <div class="filter-group">
+          <h4 class="filter-group-title">Beden & Yaş</h4>
+          <div class="size-filter-chips" id="sizeFilterChips">
+            <button class="size-chip-btn active" data-size="all">Tümü</button>
+            <button class="size-chip-btn" data-size="0-3 Ay">0-3 Ay</button>
+            <button class="size-chip-btn" data-size="3-6 Ay">3-6 Ay</button>
+            <button class="size-chip-btn" data-size="6-12 Ay">6-12 Ay</button>
+            <button class="size-chip-btn" data-size="12-18 Ay">12-18 Ay</button>
+            <button class="size-chip-btn" data-size="2-3 Yaş">2-3 Yaş</button>
+            <button class="size-chip-btn" data-size="3-4 Yaş">3-4 Yaş</button>
+            <button class="size-chip-btn" data-size="4-5 Yaş">4-5 Yaş</button>
+            <button class="size-chip-btn" data-size="5-6 Yaş">5-6 Yaş</button>
+          </div>
+        </div>
+
+        <!-- Fiyat Aralığı -->
+        <div class="filter-group">
+          <h4 class="filter-group-title">Fiyat Aralığı (TL)</h4>
+          <div class="price-slider-box">
+            <div class="price-range-inputs">
+              <input type="number" id="minPriceInput" class="price-input" placeholder="En az" min="0" value="0">
+              <span>-</span>
+              <input type="number" id="maxPriceInput" class="price-input" placeholder="En çok" min="0" value="1500">
+            </div>
+            <button class="btn btn-outline-primary btn-sm" onclick="applyFilters()" style="margin-top: 6px;">Filtrele</button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- SAĞ ÜRÜN LİSTESİ BÖLÜMÜ -->
+      <section class="catalog-main">
+        <!-- Üst Toolbar (Sıralama & Bilgi) -->
+        <div class="catalog-toolbar">
+          <div class="catalog-count" id="catalogCountText">
+            Yükleniyor...
+          </div>
+
+          <div style="display: flex; align-items: center; gap: 12px;">
+            <button class="mobile-filter-trigger" onclick="toggleMobileFilters()">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line><line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line><line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line><line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line><line x1="17" y1="16" x2="23" y2="16"></line></svg>
+              Filtrele
+            </button>
+
+            <div class="catalog-sort-box">
+              <label for="catalogSort">Sırala:</label>
+              <select id="catalogSort" class="catalog-sort-select" onchange="applyFilters()">
+                <option value="default">Öne Çıkanlar</option>
+                <option value="newest">En Yeniler</option>
+                <option value="price-asc">Fiyat: Düşükten Yükseğe</option>
+                <option value="price-desc">Fiyat: Yüksekten Düşüğe</option>
+                <option value="rating">Müşteri Puanı</option>
+                <option value="name-asc">İsim (A-Z)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ürünler Izgarası -->
+        <div class="products-grid" id="catalogProductsGrid">
+          <!-- js/products.js ile doldurulacak -->
+        </div>
+
+        <!-- Eşleşme Bulunamadı Durumu -->
+        <div class="empty-cart-state" id="noProductsFound" style="display: none; background: #FFF; border-radius: 8px; border: 1px solid var(--border-light); margin-top: 20px;">
+          <div class="empty-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#B87A44" stroke-width="1.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+          </div>
+          <h4>Aradığınız kriterlere uygun ürün bulunamadı</h4>
+          <p>Lütfen arama terimlerinizi veya filtrelerinizi değiştirerek tekrar deneyiniz.</p>
+          <button class="btn btn-primary" onclick="resetAllFilters()">Tüm Filtreleri Temizle</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-about">
+          <span class="brand-name" style="font-size: 1.5rem; margin-bottom: 10px; display: inline-block;">MINOA KIDS</span>
+          <p>Çocukların hassas tenine saygılı, zamansız ve sürdürülebilir doğal çocuk modası. Her parça sevgiyle ve özenle üretilir.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Koleksiyonlar</h4>
+          <ul class="footer-links">
+            <li><a href="products.html?category=bebek">Bebek (0-24 Ay)</a></li>
+            <li><a href="products.html?category=kiz-cocuk">Kız Çocuk (2-8 Yaş)</a></li>
+            <li><a href="products.html?category=erkek-cocuk">Erkek Çocuk (2-8 Yaş)</a></li>
+            <li><a href="products.html?category=aksesuar">Aksesuar & Ayakkabı</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Müşteri Hizmetleri</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">Hakkımızda & Değerlerimiz</a></li>
+            <li><a href="cart.html">Sepetim & WhatsApp Sipariş</a></li>
+            <li><a href="about.html#faq">Sıkça Sorulan Sorular</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>WhatsApp Sipariş</h4>
+          <div class="footer-contact-list">
+            <div class="contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+              <span>+90 5XX XXX XX XX</span>
+            </div>
+            <div class="contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span>info@minoakids.com</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Minoa Kids Çocuk Giyim. Tüm hakları saklıdır.</p>
+        <div class="footer-payments">
+          <span class="payment-badge">WhatsApp Sipariş</span>
+          <span class="payment-badge">Havale / EFT</span>
+          <span class="payment-badge">SSL Güvenlik</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- OFFCANVAS SEPET ÇEKMECESİ -->
+  <div class="cart-overlay" id="cartOverlay" onclick="closeCartDrawer()"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Alışveriş Sepeti">
+    <div class="cart-drawer-header">
+      <h3>Sepetiniz (<span class="cart-count-badge" style="position: static; display: inline-block;">0</span>)</h3>
+      <button class="cart-drawer-close" onclick="closeCartDrawer()" aria-label="Kapat">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+    <div class="cart-drawer-body" id="cartDrawerBody"></div>
+    <div class="cart-drawer-footer" id="cartDrawerFooter"></div>
+  </aside>
+
+  <!-- MOBİL MENÜ DRAWER -->
+  <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+  <aside class="mobile-menu-drawer" id="mobileMenuDrawer">
+    <div class="mobile-menu-header">
+      <span class="brand-name" style="font-size: 1.3rem;">MINOA KIDS</span>
+      <button class="action-btn" id="mobileMenuClose" aria-label="Kapat">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link">Ana Sayfa</a>
+      <a href="products.html" class="mobile-nav-link active">Tüm Ürünler</a>
+      <a href="products.html?category=bebek" class="mobile-nav-link">Bebek (0-24 Ay)</a>
+      <a href="products.html?category=kiz-cocuk" class="mobile-nav-link">Kız Çocuk</a>
+      <a href="products.html?category=erkek-cocuk" class="mobile-nav-link">Erkek Çocuk</a>
+      <a href="products.html?category=aksesuar" class="mobile-nav-link">Aksesuar</a>
+      <a href="about.html" class="mobile-nav-link">Hakkımızda</a>
+      <a href="cart.html" class="mobile-nav-link">Sepetim</a>
+    </nav>
+  </aside>
+
+  <!-- SCRIPTS -->
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+
+  <script>
+    // Filtreleme State'i
+    let currentCategory = 'all';
+    let currentSize = 'all';
+    let searchQuery = '';
+    let isWishlistFilter = false;
+
+    function parseUrlParams() {
+      const urlParams = new URLSearchParams(window.location.search);
+      if (urlParams.has('category')) {
+        currentCategory = urlParams.get('category');
+      }
+      if (urlParams.has('search')) {
+        searchQuery = urlParams.get('search');
+        const input = document.getElementById('catalogSearchInput');
+        if (input) input.value = searchQuery;
+      }
+      if (urlParams.has('wishlist')) {
+        isWishlistFilter = true;
+      }
+      if (urlParams.has('sort')) {
+        const sortSelect = document.getElementById('catalogSort');
+        if (sortSelect) sortSelect.value = urlParams.get('sort');
+      }
+    }
+
+    function updateCategoryButtons() {
+      document.querySelectorAll('#categoryFilterList .filter-cat-btn').forEach(btn => {
+        const catId = btn.getAttribute('data-cat');
+        if (catId === currentCategory) {
+          btn.classList.add('active');
+        } else {
+          btn.classList.remove('active');
+        }
+        const countEl = btn.querySelector('.cat-count');
+        if (countEl && Array.isArray(window.CATEGORIES_DATA)) {
+          const catObj = window.CATEGORIES_DATA.find(c => c.id === catId);
+          if (catObj) countEl.textContent = `(${catObj.count})`;
+        }
+      });
+    }
+
+    function updateTitles() {
+      const titleEl = document.getElementById('catalogTitle');
+      const subEl = document.getElementById('catalogSubtitle');
+      
+      if (isWishlistFilter) {
+        titleEl.textContent = 'Favori Ürünlerim';
+        subEl.textContent = 'Beğendiğiniz ve daha sonra incelemek istediğiniz doğal parçalar.';
+        return;
+      }
+
+      if (searchQuery) {
+        titleEl.textContent = `"${searchQuery}" için Arama Sonuçları`;
+        subEl.textContent = 'Arama kriterlerinize en uygun ürünler listeleniyor.';
+        return;
+      }
+
+      switch (currentCategory) {
+        case 'bebek':
+          titleEl.textContent = 'Bebek Koleksiyonu (0-24 Ay)';
+          subEl.textContent = 'Hassas bebek cildine uygun %100 organik pamuklu tulumlar, zıbınlar ve patikler.';
+          break;
+        case 'kiz-cocuk':
+          titleEl.textContent = 'Kız Çocuk Koleksiyonu (2-8 Yaş)';
+          subEl.textContent = 'Fırfırlı doğal keten elbiseler, pastel bluzlar ve romantik dokular.';
+          break;
+        case 'erkek-cocuk':
+          titleEl.textContent = 'Erkek Çocuk Koleksiyonu (2-8 Yaş)';
+          subEl.textContent = 'Hakim yaka nefes alan keten gömlekler, kanvas şortlar ve tulum pantolonlar.';
+          break;
+        case 'aksesuar':
+          titleEl.textContent = 'Aksesuar & Ayakkabı';
+          subEl.textContent = 'Bitkisel tabaklanmış hakiki deri patikler, hasır şapkalar ve müslin battaniyeler.';
+          break;
+        default:
+          titleEl.textContent = 'Tüm Çocuk Giyim Koleksiyonu';
+          subEl.textContent = 'Doğal keten, yumuşak organik pamuk ve nefes alan kumaşlarla hazırlanan parçalar.';
+      }
+    }
+
+    function applyFilters() {
+      const minPrice = parseFloat(document.getElementById('minPriceInput').value) || 0;
+      const maxPrice = parseFloat(document.getElementById('maxPriceInput').value) || Infinity;
+      const sortVal = document.getElementById('catalogSort').value;
+
+      let filtered = filterProducts({
+        category: currentCategory,
+        search: searchQuery,
+        minPrice: minPrice,
+        maxPrice: maxPrice,
+        size: currentSize === 'all' ? '' : currentSize,
+        sort: sortVal
+      });
+
+      if (isWishlistFilter) {
+        const wishlistIds = getWishlist();
+        filtered = filtered.filter(p => wishlistIds.includes(p.id));
+      }
+
+      const grid = document.getElementById('catalogProductsGrid');
+      const countText = document.getElementById('catalogCountText');
+      const emptyState = document.getElementById('noProductsFound');
+
+      countText.textContent = `Toplam ${filtered.length} ürün gösteriliyor`;
+
+      if (filtered.length === 0) {
+        grid.style.display = 'none';
+        emptyState.style.display = 'block';
+      } else {
+        grid.style.display = 'grid';
+        emptyState.style.display = 'none';
+        grid.innerHTML = filtered.map(p => renderProductCard(p)).join('');
+      }
+
+      updateCategoryButtons();
+      updateTitles();
+      if (typeof updateWishlistButtons === 'function') {
+        updateWishlistButtons();
+      }
+    }
+
+    function resetAllFilters() {
+      currentCategory = 'all';
+      currentSize = 'all';
+      searchQuery = '';
+      isWishlistFilter = false;
+      document.getElementById('minPriceInput').value = '0';
+      document.getElementById('maxPriceInput').value = '1500';
+      document.getElementById('catalogSearchInput').value = '';
+      document.getElementById('catalogSort').value = 'default';
+
+      document.querySelectorAll('#sizeFilterChips .size-chip-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-size') === 'all');
+      });
+
+      applyFilters();
+    }
+
+    function toggleMobileFilters() {
+      const sidebar = document.getElementById('filterSidebar');
+      if (sidebar) sidebar.classList.toggle('mobile-open');
+    }
+
+    document.addEventListener('DOMContentLoaded', async () => {
+      parseUrlParams();
+
+      if (typeof loadProductsFromApi === 'function') {
+        await loadProductsFromApi();
+      }
+      if (isWishlistFilter && typeof syncWishlistFromApi === 'function') {
+        await syncWishlistFromApi();
+      }
+
+      // Kategori butonları dinleyicisi
+      document.querySelectorAll('#categoryFilterList .filter-cat-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentCategory = btn.getAttribute('data-cat');
+          isWishlistFilter = false;
+          applyFilters();
+        });
+      });
+
+      // Beden chipleri dinleyicisi
+      document.querySelectorAll('#sizeFilterChips .size-chip-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#sizeFilterChips .size-chip-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentSize = btn.getAttribute('data-size');
+          applyFilters();
+        });
+      });
+
+      // Arama formu dinleyicisi
+      const searchForm = document.getElementById('catalogSearchForm');
+      if (searchForm) {
+        searchForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const input = document.getElementById('catalogSearchInput');
+          searchQuery = input.value.trim();
+          applyFilters();
+        });
+      }
+
+      applyFilters();
+    });
+  </script>
+</body>
+</html>
