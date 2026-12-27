@@ -1,18 +1,22 @@
-# Minoa Kids – Çocuk Giyim E-Ticaret Web Uygulaması
+# Çocuk Giyim E-Ticaret Sitesi
 
-Çocuk ve bebek giyim ürünleri için tasarlanmış; ürün detay sayfaları, beden/renk seçimi, sepet & kargo hesaplama ve admin paneline sahip full-stack e-ticaret web uygulaması.
+Bebek ve çocuk giyim ürünleri için geliştirilmiş; kategori bazlı vitrin, ürün detay sayfası, beden/renk seçimi, sepet yönetimi ve yönetici paneli barındıran e-ticaret web uygulaması.
 
-## Özellikler
+## Ne İşe Yarar?
 
-- **Modern Vitrin & Kategori Yapısı:** Bebek, kız çocuk, erkek çocuk ve aksesuar kategorileri, yeni ürünler ve çok satanlar listesi.
-- **Ürün Detay & Filtreleme:** Beden, renk, kumaş/bakım bilgileri ve stok durumu gösterimi.
-- **Sepet & Sipariş Yönetimi:** Ücretsiz kargo eşiği hesaplama, misafir ve üye sepeti, sipariş oluşturma.
-- **Yönetici Paneli (`admin.html`):** Ürün, kullanıcı ve sipariş takibi.
+Müşterilerin bebek, kız çocuk, erkek çocuk ve aksesuar kategorilerinde ürün araması, beden ve renk seçerek sepete eklemesi, kargo eşiği hesaplamasıyla sipariş oluşturması için tasarlanmıştır. Yönetici panelinden ürünler, kullanıcılar ve siparişler izlenebilir.
 
-## Teknolojiler
+## Öne Çıkan Özellikler
+
+- **Kategori ve Vitrin Yönetimi:** Bebek, kız çocuk, erkek çocuk ve aksesuar kategorileri; yeni gelenler ve çok satanlar listesi.
+- **Zengin Ürün Detay Sayfası:** Ürün galerisi, beden/renk seçenekleri, kumaş ve bakım talimatları ile stok bilgisi.
+- **Sepet & Kargo Hesaplama:** Misafir veya üye olarak sepete ekleme, belirli tutar üzerinde ücretsiz kargo hesaplama ve sipariş oluşturma.
+- **Yönetici Paneli (`admin.html`):** Ürün, sipariş ve kullanıcı kayıtlarını tek ekrandan yönetme.
+
+## Kullanılan Teknolojiler
 
 - **Backend:** Node.js (`>= 22.5.0`, yerleşik `node:sqlite`), Express.js
-- **Veritabanı:** SQLite (`database.sqlite` ilk çalıştırmada otomatik oluşturulur)
+- **Veritabanı:** SQLite (ilk çalıştırmada `database.sqlite` otomatik oluşturulur ve örnek ürünlerle doldurulur)
 - **Frontend:** HTML5, CSS3, Vanilla JavaScript
 
 ## Kurulum ve Çalıştırma
@@ -22,7 +26,7 @@ npm install
 npm start
 ```
 
-Uygulama varsayılan olarak **`http://localhost:3000`** adresinde çalışır. (Windows'ta `baslat.bat` ile de başlatabilirsiniz.)
+Uygulama varsayılan olarak **`http://localhost:3000`** adresinde çalışır. *(Windows'ta `baslat.bat` dosyası ile de başlatabilirsiniz.)*
 
 ## Örnek Test Hesapları
 
